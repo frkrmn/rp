@@ -1936,3 +1936,17 @@
 [2026-11-29T06:05:50.746Z] XRP: login duvarı tespit edildi, değer okunamayabilir. Cookie'leri yenilemen gerekebilir.
 [2026-11-29T06:05:50.854Z] XRP: $1.28
 [2026-11-29T06:05:51.475Z] Çalıştırma tamamlandı, realized_price_data.json güncellendi.
+[2026-11-30T06:05:02.372Z] Çalıştırma başladı (headless=true)
+[2026-11-30T06:05:03.373Z] UYARI: glassnode_cookies.json bulunamadı. Oturumsuz istek yapılacak, Studio muhtemelen login duvarı gösterecek ve değer okunamayacak.
+[2026-11-30T06:05:16.381Z] BTC: login duvarı tespit edildi, değer okunamayabilir. Cookie'leri yenilemen gerekebilir.
+[2026-11-30T06:05:16.635Z] BTC: $53018.4
+[2026-11-30T06:05:17.091Z] UYARI: glassnode_cookies.json bulunamadı. Oturumsuz istek yapılacak, Studio muhtemelen login duvarı gösterecek ve değer okunamayacak.
+[2026-11-30T06:05:27.668Z] ETH: login duvarı tespit edildi, değer okunamayabilir. Cookie'leri yenilemen gerekebilir.
+[2026-11-30T06:05:27.791Z] ETH: $2213.14
+[2026-11-30T06:05:28.150Z] UYARI: glassnode_cookies.json bulunamadı. Oturumsuz istek yapılacak, Studio muhtemelen login duvarı gösterecek ve değer okunamayacak.
+[2026-11-30T06:05:37.857Z] SOL: login duvarı tespit edildi, değer okunamayabilir. Cookie'leri yenilemen gerekebilir.
+[2026-11-30T06:05:38.053Z] SOL: $110.5
+[2026-11-30T06:05:38.277Z] UYARI: glassnode_cookies.json bulunamadı. Oturumsuz istek yapılacak, Studio muhtemelen login duvarı gösterecek ve değer okunamayacak.
+[2026-11-30T06:05:46.305Z] XRP: login duvarı tespit edildi, değer okunamayabilir. Cookie'leri yenilemen gerekebilir.
+[2026-11-30T06:05:46.522Z] XRP: $1.28
+[2026-11-30T06:05:47.202Z] Çalıştırma tamamlandı, realized_price_data.json güncellendi.
