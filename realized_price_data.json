@@ -1,42 +1,42 @@
 [
   {
-    "run_timestamp_utc": "2026-12-07T06:05:59.909Z",
+    "run_timestamp_utc": "2026-12-08T06:06:18.750Z",
     "results": [
       {
         "symbol": "BTC",
         "url": "https://studio.glassnode.com/charts/market.PriceRealizedUsd?a=BTC",
-        "date": "2026-12-07",
-        "scraped_at_utc": "2026-12-07T06:05:18.868Z",
-        "latest_value_raw_text": "LATEST VALUES\n$51,887.34\n24 hours ago\n$420,690\n10 minutes ago",
-        "realized_price_usd": 51887.34,
+        "date": "2026-12-08",
+        "scraped_at_utc": "2026-12-08T06:05:22.854Z",
+        "latest_value_raw_text": "LATEST VALUES\n$51,760.27\n24 hours ago\n$420,690\n10 minutes ago",
+        "realized_price_usd": 51760.27,
         "login_wall_detected": true,
         "error": null
       },
       {
         "symbol": "ETH",
         "url": "https://studio.glassnode.com/charts/market.PriceRealizedUsd?a=ETH",
-        "date": "2026-12-07",
-        "scraped_at_utc": "2026-12-07T06:05:33.214Z",
-        "latest_value_raw_text": "LATEST VALUES\n$2,177.14\n24 hours ago\n$420,690\n10 minutes ago",
-        "realized_price_usd": 2177.14,
+        "date": "2026-12-08",
+        "scraped_at_utc": "2026-12-08T06:05:42.034Z",
+        "latest_value_raw_text": "LATEST VALUES\n$2,174.18\n24 hours ago\n$420,690\n10 minutes ago",
+        "realized_price_usd": 2174.18,
         "login_wall_detected": true,
         "error": null
       },
       {
         "symbol": "SOL",
         "url": "https://studio.glassnode.com/charts/market.PriceRealizedUsd?a=SOL",
-        "date": "2026-12-07",
-        "scraped_at_utc": "2026-12-07T06:05:46.150Z",
-        "latest_value_raw_text": "LATEST VALUES\n$108.54\n24 hours ago\n$420,690\n10 minutes ago",
-        "realized_price_usd": 108.54,
+        "date": "2026-12-08",
+        "scraped_at_utc": "2026-12-08T06:05:58.057Z",
+        "latest_value_raw_text": "LATEST VALUES\n$108.22\n24 hours ago\n$420,690\n10 minutes ago",
+        "realized_price_usd": 108.22,
         "login_wall_detected": true,
         "error": null
       },
       {
         "symbol": "XRP",
         "url": "https://studio.glassnode.com/charts/market.PriceRealizedUsd?a=XRP",
-        "date": "2026-12-07",
-        "scraped_at_utc": "2026-12-07T06:05:59.112Z",
+        "date": "2026-12-08",
+        "scraped_at_utc": "2026-12-08T06:06:18.036Z",
         "latest_value_raw_text": "LATEST VALUES\n$1.25\n24 hours ago\n$420,690\n10 minutes ago",
         "realized_price_usd": 1.25,
         "login_wall_detected": true,
